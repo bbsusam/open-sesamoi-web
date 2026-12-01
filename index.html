@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow" />
   <title>LE PROJET OPEN SESAMOI — Q2 2027</title>
+  <link rel="icon" type="image/png" href="lepos-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,400&display=swap" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
@@ -24,24 +25,27 @@
       padding: 2rem;
       font-family: 'EB Garamond', Georgia, serif;
     }
-    h1 {
-      font-weight: 400;
-      font-size: clamp(2rem, 5vw, 3.25rem);
-      line-height: 1.2;
-      letter-spacing: 0.04em;
-      margin-bottom: 1rem;
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .logo {
+      width: clamp(240px, 42vw, 380px);
+      height: auto;
+      margin-bottom: 1.5rem;
     }
     p {
       font-style: italic;
-      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      font-size: clamp(1.35rem, 3vw, 1.75rem);
       color: #5C5B57;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
     }
   </style>
 </head>
 <body>
   <main>
-    <h1>LE PROJET OPEN SESAMOI</h1>
+    <img src="lepos-logo.png" alt="Le Projet Open Sesamoi" class="logo" />
     <p>Q2 2027</p>
   </main>
 </body>
